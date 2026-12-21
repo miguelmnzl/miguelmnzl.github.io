@@ -157,6 +157,8 @@ a.c:hover .arrow{background:var(--lime);color:#000;border-color:var(--lime);tran
 
 /* stack */
 .chips{display:flex;flex-wrap:wrap;gap:10px}
+.stk{display:grid;gap:26px}
+.sg h3{font:600 12px 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text,var(--lime));margin:0 0 12px}
 .chip{font:500 14px 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;padding:12px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);transition:all .15s}
 .chip:hover{background:var(--lime);color:#000;border-color:var(--lime);transform:translateY(-3px) rotate(-1deg)}
 
@@ -303,8 +305,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap rv">
     <div class="eyebrow">03 · Stack</div>
     <h2>Herramientas</h2>
-    <div class="chips">
-      <span class="chip">Python</span><span class="chip">pandas</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">R</span><span class="chip">tidyverse</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">StatsBomb</span><span class="chip">Wyscout</span><span class="chip">Opta</span><span class="chip">FBref</span><span class="chip">Understat</span><span class="chip">Git</span><span class="chip">Claude Code</span>
+<div class="stk">
+      <div class="sg"><h3>Programación y datos</h3><div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">R</span><span class="chip">tidyverse</span><span class="chip">Git</span><span class="chip">Claude Code</span></div></div>
+      <div class="sg"><h3>Visualización</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span></div></div>
+      <div class="sg"><h3>Proveedores de datos</h3><div class="chips"><span class="chip">StatsBomb</span><span class="chip">Wyscout</span><span class="chip">Opta</span><span class="chip">FBref</span><span class="chip">Understat</span><span class="chip">BeSoccer Pro</span></div></div>
+      <div class="sg"><h3>Vídeo y tracking</h3><div class="chips"><span class="chip">VEO Technologies</span><span class="chip">360Player</span><span class="chip">Hudl Sportscode</span><span class="chip">Metrica Sports</span><span class="chip">SkillCorner</span></div></div>
+      <div class="sg"><h3>Scouting y mercado</h3><div class="chips"><span class="chip">Transfermarkt</span><span class="chip">Sofascore</span><span class="chip">FotMob</span><span class="chip">InStat</span><span class="chip">Driblab</span><span class="chip">SciSports</span></div></div>
     </div>
   </div>
 </section>
@@ -418,7 +424,7 @@ const EN={
 'Con quién colaboro':'Who I work with',
 'Academia de fútbol':'Football academy','Club de fútbol':'Football club','Agencia de representación':'Representation agency','Consultoría':'Consultancy',
 'Jugador UD Ibiza B':'Player, UD Ibiza B','Jugador CD Atlético Baleares':'Player, CD Atlético Baleares','Medio de comunicación':'Media outlet',
-'03 · Stack':'03 · Stack','Herramientas':'Tools',
+'Programación y datos':'Programming & data','Visualización':'Visualization','Proveedores de datos':'Data providers','Vídeo y tracking':'Video & tracking','Scouting y mercado':'Scouting & market','03 · Stack':'03 · Stack','Herramientas':'Tools',
 '04 · Experiencia':'04 · Experience','Trayectoria':'Career',
 'Ago 2025 — Presente':'Aug 2025 — Present','Jul 2025 — Presente':'Jul 2025 — Present','Jul 2022 — Presente':'Jul 2022 — Present',
 'Acatec Spain · Jornada completa':'Acatec Spain · Full-time','Alicante, Comunidad Valenciana · Presencial':'Alicante, Valencian Community · On-site',
