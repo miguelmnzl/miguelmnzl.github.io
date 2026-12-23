@@ -108,6 +108,9 @@ html:not(.dark) #tout .tk{color:#7c3aed}html:not(.dark) #tout .ts{color:#3f7d00}
 #tout .to{color:var(--mute)}#tout .tok{color:var(--accent-text)}#tout .tw{color:#febc2e}
 #tout .cur{display:inline-block;width:.6em;height:1.15em;background:var(--lime);vertical-align:-.2em;margin-left:1px;animation:b 1s steps(1) infinite}
 @keyframes b{50%{opacity:0}}
+.hav{display:none}
+@media(max-width:700px){.who{display:flex;align-items:center;gap:18px;margin:22px 0}.hero .who h1{margin:0;font-size:clamp(40px,12vw,56px)}
+.hero .hav{display:block;flex:none;width:clamp(84px,25vw,108px);height:clamp(84px,25vw,108px);border-radius:50%;object-fit:cover;border:3px solid var(--lime)}}
 @media(prefers-reduced-motion:reduce){#tout .cur,.rec i{animation:none}}
 
 /* sections */
@@ -222,7 +225,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap hero">
     <div class="hl">
       <span class="pill"><i></i>Disponible</span>
-      <h1>Miguel<br><em>Muñoz</em></h1>
+      <div class="who"><img class="hav" alt=""><h1>Miguel<br><em>Muñoz</em></h1></div>
+      <script>document.querySelector(".hav").src=document.querySelector(".mark img").src</script>
       <p class="lead"><b>Football Performance Analyst.</b> Advanced Data Modelling &amp; Tactical Analysis. Scouting.</p>
       <div class="cta">
         <a class="btn p" href="#proyectos">Ver proyectos →</a>
